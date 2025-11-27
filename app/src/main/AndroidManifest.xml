@@ -1,0 +1,33 @@
+<!-- app/src/main/AndroidManifest.xml -->
+<!-- Role: Declares app-level metadata, permissions, and entry points. -->
+<!-- Reason: Android needs this manifest to install and launch the app. -->
+<!-- Relevant Files: app/src/main/java/com/example/openskyapp/MainActivity.kt, app/src/main/res/layout/activity_main.xml -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.openskyapp"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="true"
+        android:theme="@style/Theme.OpenSkyAPP">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

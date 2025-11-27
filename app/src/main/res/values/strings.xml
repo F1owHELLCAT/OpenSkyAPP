@@ -1,0 +1,41 @@
+<!-- app/src/main/res/values/strings.xml -->
+<!-- Role: Declares localized strings for the OpenSky UI elements. -->
+<!-- Reason: Centralizes user-facing text so layouts and code stay clean. -->
+<!-- Relevant Files: app/src/main/res/layout/activity_main.xml, app/src/main/java/com/example/openskyapp/MainActivity.kt -->
+<resources>
+    <string name="app_name">OpenSkyAPP</string>
+    <string name="button_click">更新</string>
+    <string name="fetch_data_failed">データ取得に失敗しました</string>
+    <string name="no_flights_in_area">エリア内に飛行機はありません</string>
+    <string name="data_parse_error">データ解析エラー</string>
+    <string name="not_available">該当なし</string>
+    <string name="boolean_true">はい</string>
+    <string name="boolean_false">いいえ</string>
+    <string name="icao24_label">ICAO24: %1$s</string>
+    <string name="callsign_label">コールサイン: %1$s</string>
+    <string name="origin_country_label">出発国: %1$s</string>
+    <string name="time_position_label">位置取得時刻: %1$s</string>
+    <string name="last_contact_label">最終通信時刻: %1$s</string>
+    <string name="longitude_label">経度: %1$s</string>
+    <string name="latitude_label">緯度: %1$s</string>
+    <string name="baro_altitude_label">気圧高度(m): %1$s</string>
+    <string name="geo_altitude_label">ジオイド高度(m): %1$s</string>
+    <string name="velocity_label">速度(m/s): %1$s</string>
+    <string name="true_track_label">真方位(°): %1$s</string>
+    <string name="vertical_rate_label">昇降率(m/s): %1$s</string>
+    <string name="on_ground_label">地上: %1$s</string>
+    <string name="sensors_label">センサーID: %1$s</string>
+    <string name="squawk_label">スクォーク: %1$s</string>
+    <string name="spi_label">SPI: %1$s</string>
+    <string name="position_source_label">測位ソース: %1$s</string>
+    <string name="position_source_adsb">ADS-B</string>
+    <string name="position_source_ast">ASTERIX</string>
+    <string name="position_source_mlat">MLAT</string>
+    <string name="position_source_unknown">不明</string>
+    <string name="photo_content_description">機体写真</string>
+    <string name="photo_credit_initial">写真: --</string>
+    <string name="photo_credit_label">写真: %1$s</string>
+    <string name="photo_credit_unknown">情報なし</string>
+    <string name="photo_loading">写真検索中...</string>
+    <string name="photo_fetch_failed">写真取得に失敗しました</string>
+</resources>
